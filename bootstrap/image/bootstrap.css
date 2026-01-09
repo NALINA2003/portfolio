@@ -1,0 +1,7 @@
+
+.explore{
+    border: 1px solid black;
+}
+.explore:hover{
+   border-color: red !important;
+}
